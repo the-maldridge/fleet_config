@@ -1,5 +1,5 @@
 module "router" {
-  source = "../modules/mikrotik-edge"
+  source = "../../modules/mikrotik-edge"
 
   hostname = "edge0"
   subnets = {
