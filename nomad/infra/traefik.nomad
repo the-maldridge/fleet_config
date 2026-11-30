@@ -33,7 +33,7 @@ job "traefik" {
     task "server" {
       driver = "docker"
       config {
-        image        = "docker.io/traefik:v3.5.3"
+        image        = "docker.io/traefik:v3.8.0"
         network_mode = "host"
         args = [
           "--api.dashboard=true",
