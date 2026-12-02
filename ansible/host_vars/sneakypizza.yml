@@ -84,3 +84,6 @@ nomad_volumes:
   - name: gameday_data
     path: /nomad/gameday
     read_only: false
+  - name: playout_data
+    path: /nomad/playout
+    read_only: false
